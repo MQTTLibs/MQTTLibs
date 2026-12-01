@@ -23,6 +23,17 @@ are not official Eclipse or JsonCpp releases.
 - [Paho C++](https://github.com/MQTTLibs/paho.mqtt.cpp) — upstream: [Eclipse Paho](https://github.com/eclipse-paho/paho.mqtt.cpp)
 - [JsonCpp](https://github.com/MQTTLibs/jsoncpp) — upstream: [open-source-parsers](https://github.com/open-source-parsers/jsoncpp)
 
+## Client forks
+
+| Environment | MQTTLibs fork | Original project |
+| --- | --- | --- |
+| Python | [paho.mqtt.python](https://github.com/MQTTLibs/paho.mqtt.python) | [Eclipse Paho](https://github.com/eclipse-paho/paho.mqtt.python) |
+| Node.js / browser | [MQTT.js](https://github.com/MQTTLibs/MQTT.js) | [mqttjs](https://github.com/mqttjs/MQTT.js) |
+| Arduino | [pubsubclient](https://github.com/MQTTLibs/pubsubclient) | [knolleary](https://github.com/knolleary/pubsubclient) |
+
+These are GitHub forks for exploring the client ecosystem. Follow the original
+projects for official releases and upstream support.
+
 ## Contribute
 
 Bug reports with reproducible commands, topic edge cases and small examples are
